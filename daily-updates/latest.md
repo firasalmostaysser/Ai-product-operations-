@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-11-27
+# Daily AI Career Brief - 2026-11-28
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Portfolio and Publishing**: Focus on case-study quality, metrics narrative, and public visibility.
+- **Interview and Communication**: Focus on recorded answers and concise storytelling with STAR format.
 
 ## Priority Themes
 
