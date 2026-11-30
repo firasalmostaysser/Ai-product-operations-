@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-11-29
+# Daily AI Career Brief - 2026-11-30
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Review and Planning**: Focus on weekly scoreboard, gaps, and next week's execution plan.
+- **AI Product Operations**: Focus on triage quality, incident routing, and handoff documentation.
 
 ## Priority Themes
 
@@ -30,10 +30,10 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] GPT-6 models demonstrate intrinsic protein-design capabilities (https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
-- [OpenAI News] Searching for distant planets with Astra (https://openai.com/index/searching-for-distant-planets-with-astra)
-- [Hugging Face Blog] Taking Trainium3 to the Track: Generating Videos with LTX-2.5 (https://huggingface.co/blog/video-trainium3)
-- [Hugging Face Blog] Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon (https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
+- [OpenAI News] Netomi unlocks the agentic web for the enterprise (https://openai.com/business/customer-stories/netomi-2026)
+- [OpenAI News] People must remain in control of the future (https://openai.com/index/people-must-remain-in-control-of-the-future)
+- [Hugging Face Blog] Introducing Olmicro: Small, efficient hybrid models built in the open (https://huggingface.co/blog/allenai/olmicro)
+- [Hugging Face Blog] Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion (https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
 - [n8n Blog] How Fault Tolerance Supports Reliable AI Workflows (https://blog.n8n.io/fault-tolerance/)
 - [n8n Blog] Architectural Patterns for Deterministic AI Pipelines (https://blog.n8n.io/deterministic-ai/)
 
