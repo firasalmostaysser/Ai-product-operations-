@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-11-30
+# Daily AI Career Brief - 2026-12-02
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **AI Product Operations**: Focus on triage quality, incident routing, and handoff documentation.
+- **Agent Building**: Focus on tool schemas, planner-executor flow, and fallback logic.
 
 ## Priority Themes
 
@@ -30,12 +30,12 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
+- [OpenAI News] OpenAI and AWS expand partnership at re:Invent (https://openai.com/index/openai-aws-reinvent-2026)
 - [OpenAI News] Netomi unlocks the agentic web for the enterprise (https://openai.com/business/customer-stories/netomi-2026)
-- [OpenAI News] People must remain in control of the future (https://openai.com/index/people-must-remain-in-control-of-the-future)
-- [Hugging Face Blog] Introducing Olmicro: Small, efficient hybrid models built in the open (https://huggingface.co/blog/allenai/olmicro)
-- [Hugging Face Blog] Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion (https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
-- [n8n Blog] How Fault Tolerance Supports Reliable AI Workflows (https://blog.n8n.io/fault-tolerance/)
-- [n8n Blog] Architectural Patterns for Deterministic AI Pipelines (https://blog.n8n.io/deterministic-ai/)
+- [Hugging Face Blog] Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments (https://huggingface.co/blog/allenai/dr-tulu2)
+- [Hugging Face Blog] Harness Engineering Through Configuration: What VAKRA Taught CUGA (https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra)
+- [n8n Blog] Introducing Self-healing workflows (https://blog.n8n.io/introducing-self-healing-workflows/)
+- [n8n Blog] How we sped up product research 4x with our own n8n agent (https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/)
 
 ## Non-Negotiable Daily Checklist
 
