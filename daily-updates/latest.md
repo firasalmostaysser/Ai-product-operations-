@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-02
+# Daily AI Career Brief - 2026-12-03
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Agent Building**: Focus on tool schemas, planner-executor flow, and fallback logic.
+- **MCP and Integrations**: Focus on tool/resource contracts and secure system boundaries.
 
 ## Priority Themes
 
@@ -30,12 +30,12 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] OpenAI and AWS expand partnership at re:Invent (https://openai.com/index/openai-aws-reinvent-2026)
-- [OpenAI News] Netomi unlocks the agentic web for the enterprise (https://openai.com/business/customer-stories/netomi-2026)
-- [Hugging Face Blog] Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments (https://huggingface.co/blog/allenai/dr-tulu2)
-- [Hugging Face Blog] Harness Engineering Through Configuration: What VAKRA Taught CUGA (https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra)
-- [n8n Blog] Introducing Self-healing workflows (https://blog.n8n.io/introducing-self-healing-workflows/)
-- [n8n Blog] How we sped up product research 4x with our own n8n agent (https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/)
+- [OpenAI News] The demand for frontier intelligence (https://openai.com/index/the-demand-for-frontier-intelligence)
+- [OpenAI News] How Leave a Nest’s CIO caught an outdated slide with his dot (https://openai.com/business/customer-stories/leave-a-nest)
+- [Hugging Face Blog] VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs (https://huggingface.co/blog/qvac/visionpsy2-blog)
+- [Hugging Face Blog] Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning (https://huggingface.co/blog/allenai/molmoweb2)
+- [n8n Blog] AI Agent Lifecycle Management for Production Workflows (https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/)
+- [n8n Blog] Skills over MCP support in n8n (https://blog.n8n.io/skills-over-mcp-support-in-n8n/)
 
 ## Non-Negotiable Daily Checklist
 
