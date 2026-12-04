@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-03
+# Daily AI Career Brief - 2026-12-04
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **MCP and Integrations**: Focus on tool/resource contracts and secure system boundaries.
+- **Portfolio and Publishing**: Focus on case-study quality, metrics narrative, and public visibility.
 
 ## Priority Themes
 
@@ -30,12 +30,12 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] The demand for frontier intelligence (https://openai.com/index/the-demand-for-frontier-intelligence)
-- [OpenAI News] How Leave a Nest’s CIO caught an outdated slide with his dot (https://openai.com/business/customer-stories/leave-a-nest)
-- [Hugging Face Blog] VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs (https://huggingface.co/blog/qvac/visionpsy2-blog)
-- [Hugging Face Blog] Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning (https://huggingface.co/blog/allenai/molmoweb2)
-- [n8n Blog] AI Agent Lifecycle Management for Production Workflows (https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/)
-- [n8n Blog] Skills over MCP support in n8n (https://blog.n8n.io/skills-over-mcp-support-in-n8n/)
+- [OpenAI News] How we measure alignment (https://openai.com/index/how-we-measure-alignment)
+- [OpenAI News] Intuit and OpenAI build NightFalcon to secure complex workflows (https://openai.com/business/customer-stories/intuit)
+- [Hugging Face Blog] Ash: a leading Physical AI model built for the edge (https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
+- [Hugging Face Blog] Welcome Qwen 4: Cutting-edge intelligence on-device (https://huggingface.co/blog/qwen4)
+- [n8n Blog] LLM Evaluation: What To Measure, How To Score, and When To Automate (https://blog.n8n.io/llm-evaluation/)
+- [n8n Blog] Infrastructure Automation: Workflows for DevOps and IT Teams (https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams/)
 
 ## Non-Negotiable Daily Checklist
 
