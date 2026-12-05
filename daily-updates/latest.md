@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-04
+# Daily AI Career Brief - 2026-12-05
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Portfolio and Publishing**: Focus on case-study quality, metrics narrative, and public visibility.
+- **Interview and Communication**: Focus on recorded answers and concise storytelling with STAR format.
 
 ## Priority Themes
 
@@ -30,8 +30,8 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] How we measure alignment (https://openai.com/index/how-we-measure-alignment)
-- [OpenAI News] Intuit and OpenAI build NightFalcon to secure complex workflows (https://openai.com/business/customer-stories/intuit)
+- [OpenAI News] Expanding AI access for California’s public servants (https://openai.com/index/expanding-ai-access-california-government)
+- [OpenAI News] Sierra completes 3 months of work in 2 days with Codex (https://openai.com/business/customer-stories/sierra-internal-ai-codex)
 - [Hugging Face Blog] Ash: a leading Physical AI model built for the edge (https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
 - [Hugging Face Blog] Welcome Qwen 4: Cutting-edge intelligence on-device (https://huggingface.co/blog/qwen4)
 - [n8n Blog] LLM Evaluation: What To Measure, How To Score, and When To Automate (https://blog.n8n.io/llm-evaluation/)
