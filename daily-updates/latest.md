@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-05
+# Daily AI Career Brief - 2026-12-06
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Interview and Communication**: Focus on recorded answers and concise storytelling with STAR format.
+- **Review and Planning**: Focus on weekly scoreboard, gaps, and next week's execution plan.
 
 ## Priority Themes
 
@@ -30,8 +30,8 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
+- [OpenAI News] Joint statement from OpenAI and Anthropic on recent advances in cryptography (https://openai.com/index/joint-statement-recent-advances-cryptography)
 - [OpenAI News] Expanding AI access for California’s public servants (https://openai.com/index/expanding-ai-access-california-government)
-- [OpenAI News] Sierra completes 3 months of work in 2 days with Codex (https://openai.com/business/customer-stories/sierra-internal-ai-codex)
 - [Hugging Face Blog] Ash: a leading Physical AI model built for the edge (https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
 - [Hugging Face Blog] Welcome Qwen 4: Cutting-edge intelligence on-device (https://huggingface.co/blog/qwen4)
 - [n8n Blog] LLM Evaluation: What To Measure, How To Score, and When To Automate (https://blog.n8n.io/llm-evaluation/)
