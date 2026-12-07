@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-06
+# Daily AI Career Brief - 2026-12-07
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Review and Planning**: Focus on weekly scoreboard, gaps, and next week's execution plan.
+- **AI Product Operations**: Focus on triage quality, incident routing, and handoff documentation.
 
 ## Priority Themes
 
@@ -32,10 +32,10 @@ Use this brief to decide what to build, apply for, and publish today.
 
 - [OpenAI News] Joint statement from OpenAI and Anthropic on recent advances in cryptography (https://openai.com/index/joint-statement-recent-advances-cryptography)
 - [OpenAI News] Expanding AI access for California’s public servants (https://openai.com/index/expanding-ai-access-california-government)
+- [Hugging Face Blog] Harness Adapters for All, Now! (https://huggingface.co/blog/harness-adapters-for-all)
 - [Hugging Face Blog] Ash: a leading Physical AI model built for the edge (https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
-- [Hugging Face Blog] Welcome Qwen 4: Cutting-edge intelligence on-device (https://huggingface.co/blog/qwen4)
-- [n8n Blog] LLM Evaluation: What To Measure, How To Score, and When To Automate (https://blog.n8n.io/llm-evaluation/)
-- [n8n Blog] Infrastructure Automation: Workflows for DevOps and IT Teams (https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams/)
+- [n8n Blog] Easy today, costly tomorrow. The risk in how you’re using AI agents. (https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/)
+- [n8n Blog] Skill Sync in n8n (https://blog.n8n.io/skill-sync-in-n8n/)
 
 ## Non-Negotiable Daily Checklist
 
