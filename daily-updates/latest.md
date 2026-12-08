@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-07
+# Daily AI Career Brief - 2026-12-08
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **AI Product Operations**: Focus on triage quality, incident routing, and handoff documentation.
+- **GTM Automation**: Focus on account research, prospect scoring, and outreach personalization.
 
 ## Priority Themes
 
@@ -30,12 +30,12 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] Joint statement from OpenAI and Anthropic on recent advances in cryptography (https://openai.com/index/joint-statement-recent-advances-cryptography)
-- [OpenAI News] Expanding AI access for California’s public servants (https://openai.com/index/expanding-ai-access-california-government)
+- [OpenAI News] Perplexity builds and secures AI search with Codex and Daybreak (https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
+- [OpenAI News] Millennium expands access to OpenAI models and expertise (https://openai.com/index/millennium-expands-openai-access)
+- [Hugging Face Blog] Post-quantum SSH on the Hub (https://huggingface.co/blog/ssh-post-quantum)
 - [Hugging Face Blog] Harness Adapters for All, Now! (https://huggingface.co/blog/harness-adapters-for-all)
-- [Hugging Face Blog] Ash: a leading Physical AI model built for the edge (https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
-- [n8n Blog] Easy today, costly tomorrow. The risk in how you’re using AI agents. (https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/)
-- [n8n Blog] Skill Sync in n8n (https://blog.n8n.io/skill-sync-in-n8n/)
+- [n8n Blog] 10 Essential Nodes for Automating the Physical World (https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/)
+- [n8n Blog] What 1.7million builders taught us about automation at work in 2026 (https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/)
 
 ## Non-Negotiable Daily Checklist
 
