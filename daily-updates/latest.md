@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-08
+# Daily AI Career Brief - 2026-12-09
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **GTM Automation**: Focus on account research, prospect scoring, and outreach personalization.
+- **Agent Building**: Focus on tool schemas, planner-executor flow, and fallback logic.
 
 ## Priority Themes
 
@@ -30,12 +30,12 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] Perplexity builds and secures AI search with Codex and Daybreak (https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
-- [OpenAI News] Millennium expands access to OpenAI models and expertise (https://openai.com/index/millennium-expands-openai-access)
-- [Hugging Face Blog] Post-quantum SSH on the Hub (https://huggingface.co/blog/ssh-post-quantum)
-- [Hugging Face Blog] Harness Adapters for All, Now! (https://huggingface.co/blog/harness-adapters-for-all)
+- [OpenAI News] OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm (https://openai.com/index/violence-interventions-in-chatgpt)
+- [OpenAI News] How Mazda and OpenAI are rethinking automotive design with Astra (https://openai.com/index/mazda-openai-automotive-design-astra)
+- [Hugging Face Blog] What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) (https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
+- [Hugging Face Blog] Agents That Wake Up: How CUGA Listens, Acts and Reports Back (https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
+- [n8n Blog] The key in the screenshot: one pasted credential, one very long week (https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/)
 - [n8n Blog] 10 Essential Nodes for Automating the Physical World (https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/)
-- [n8n Blog] What 1.7million builders taught us about automation at work in 2026 (https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/)
 
 ## Non-Negotiable Daily Checklist
 
