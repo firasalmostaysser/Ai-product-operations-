@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-09
+# Daily AI Career Brief - 2026-12-11
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Agent Building**: Focus on tool schemas, planner-executor flow, and fallback logic.
+- **Portfolio and Publishing**: Focus on case-study quality, metrics narrative, and public visibility.
 
 ## Priority Themes
 
@@ -30,12 +30,12 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm (https://openai.com/index/violence-interventions-in-chatgpt)
-- [OpenAI News] How Mazda and OpenAI are rethinking automotive design with Astra (https://openai.com/index/mazda-openai-automotive-design-astra)
-- [Hugging Face Blog] What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) (https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
-- [Hugging Face Blog] Agents That Wake Up: How CUGA Listens, Acts and Reports Back (https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
+- [OpenAI News] Investing in San Francisco (https://openai.com/index/investing-in-san-francisco-housing)
+- [OpenAI News] Honoring human rights defenders (https://openai.com/index/honoring-human-rights-defenders)
+- [Hugging Face Blog] The Open Data Behind Nemotron Models (https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models)
+- [Hugging Face Blog] Training the next Olmo with Google Cloud TPUs (https://huggingface.co/blog/allenai/google-cloud-neurips)
+- [n8n Blog] Build vs. Buy: An AI Agent Infrastructure Decision Guide (https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/)
 - [n8n Blog] The key in the screenshot: one pasted credential, one very long week (https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/)
-- [n8n Blog] 10 Essential Nodes for Automating the Physical World (https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/)
 
 ## Non-Negotiable Daily Checklist
 
