@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-12
+# Daily AI Career Brief - 2026-12-13
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Interview and Communication**: Focus on recorded answers and concise storytelling with STAR format.
+- **Review and Planning**: Focus on weekly scoreboard, gaps, and next week's execution plan.
 
 ## Priority Themes
 
@@ -32,6 +32,8 @@ Use this brief to decide what to build, apply for, and publish today.
 
 - [OpenAI News] Introducing GPT‑6.3 Astra (https://openai.com/index/introducing-gpt-6-3-astra)
 - [OpenAI News] How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (https://openai.com/business/customer-stories/mozilla-firefox-security)
+- [Hugging Face Blog] Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? (https://huggingface.co/blog/training-swarms-part-2)
+- [Hugging Face Blog] Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets (https://huggingface.co/blog/hf-s3ream)
 - [n8n Blog] 13 Personal AI Agents Compared: Which One Works Best for You? (https://blog.n8n.io/personal-ai-agents/)
 - [n8n Blog] The ambient inbox: Building an intelligent notification system with Nod and Philips Hue (https://blog.n8n.io/the-ambient-inbox-building-an-intelligent-notification-system-with-nod-and-philips-hue/)
 
