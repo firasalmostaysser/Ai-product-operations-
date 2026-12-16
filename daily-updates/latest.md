@@ -30,12 +30,12 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] The judgement bubble (https://openai.com/index/the-judgement-bubble)
-- [OpenAI News] Dynamic Weird Machine Programming (https://openai.com/index/dynamic-weird-machine-programming)
-- [Hugging Face Blog] NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs (https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
-- [Hugging Face Blog] Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation (https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
-- [n8n Blog] Workflows in your skills (https://blog.n8n.io/workflows-in-your-skills/)
-- [n8n Blog] Introducing SCIM provisioning: n8n access that follows your identity provider (https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/)
+- [OpenAI News] How Deutsche Telekom turns conversation into connection (https://openai.com/business/customer-stories/deutsche-telekom-iaw)
+- [OpenAI News] How Brex is testing Daybreak to speed up security reviews (https://openai.com/business/customer-stories/brex-daybreak-security-reviews)
+- [Hugging Face Blog] Hugging Face Memo Series (https://huggingface.co/blog/huggingface/hugging-face-memo-series-security)
+- [Hugging Face Blog] tokenizers v1.0.0: Faster. Correct. Everywhere. (https://huggingface.co/blog/tokenizers-v1-release)
+- [n8n Blog] Do not disturb: Building an E-paper meeting status display for Nod (https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod/)
+- [n8n Blog] n8n Assistant for Enterprise: more builders, same governance (https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/)
 
 ## Non-Negotiable Daily Checklist
 
