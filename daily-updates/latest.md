@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-15
+# Daily AI Career Brief - 2026-12-16
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **GTM Automation**: Focus on account research, prospect scoring, and outreach personalization.
+- **Agent Building**: Focus on tool schemas, planner-executor flow, and fallback logic.
 
 ## Priority Themes
 
@@ -30,12 +30,12 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” (https://openai.com/index/norad-tracks-santa-2026)
-- [OpenAI News] Meet Skydive (https://openai.com/index/meet-skydive)
-- [Hugging Face Blog] Programmatic Inference: Compiling Requests into Self-Verifying Programs (https://huggingface.co/blog/ibm-research/programmatic-inference)
-- [Hugging Face Blog] Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? (https://huggingface.co/blog/training-swarms-part-2)
+- [OpenAI News] The judgement bubble (https://openai.com/index/the-judgement-bubble)
+- [OpenAI News] Dynamic Weird Machine Programming (https://openai.com/index/dynamic-weird-machine-programming)
+- [Hugging Face Blog] NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs (https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
+- [Hugging Face Blog] Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation (https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
+- [n8n Blog] Workflows in your skills (https://blog.n8n.io/workflows-in-your-skills/)
 - [n8n Blog] Introducing SCIM provisioning: n8n access that follows your identity provider (https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/)
-- [n8n Blog] Production AI Playbook: Extending AI Agent capabilities in workflows (https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/)
 
 ## Non-Negotiable Daily Checklist
 
