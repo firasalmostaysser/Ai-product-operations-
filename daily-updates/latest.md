@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-16
+# Daily AI Career Brief - 2026-12-17
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Agent Building**: Focus on tool schemas, planner-executor flow, and fallback logic.
+- **MCP and Integrations**: Focus on tool/resource contracts and secure system boundaries.
 
 ## Priority Themes
 
@@ -30,12 +30,12 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
+- [OpenAI News] PerfectTed is making AI everyone’s advantage (https://openai.com/business/customer-stories/perfectted)
 - [OpenAI News] How Deutsche Telekom turns conversation into connection (https://openai.com/business/customer-stories/deutsche-telekom-iaw)
-- [OpenAI News] How Brex is testing Daybreak to speed up security reviews (https://openai.com/business/customer-stories/brex-daybreak-security-reviews)
 - [Hugging Face Blog] Hugging Face Memo Series (https://huggingface.co/blog/huggingface/hugging-face-memo-series-security)
 - [Hugging Face Blog] tokenizers v1.0.0: Faster. Correct. Everywhere. (https://huggingface.co/blog/tokenizers-v1-release)
-- [n8n Blog] Do not disturb: Building an E-paper meeting status display for Nod (https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod/)
-- [n8n Blog] n8n Assistant for Enterprise: more builders, same governance (https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/)
+- [n8n Blog] In 2026, partners chose n8n as the AI orchestration layer (https://blog.n8n.io/partner-ecosystem-2026/)
+- [n8n Blog] How we built an AI SDR that aligns with our company values (https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/)
 
 ## Non-Negotiable Daily Checklist
 
