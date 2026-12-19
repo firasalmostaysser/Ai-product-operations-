@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-18
+# Daily AI Career Brief - 2026-12-19
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Portfolio and Publishing**: Focus on case-study quality, metrics narrative, and public visibility.
+- **Interview and Communication**: Focus on recorded answers and concise storytelling with STAR format.
 
 ## Priority Themes
 
@@ -30,12 +30,12 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] Global post-election report (https://openai.com/index/global-post-election-report)
-- [OpenAI News] PerfectTed is making AI everyone’s advantage (https://openai.com/business/customer-stories/perfectted)
+- [OpenAI News] Staying in the loop: Measuring human oversight of agent-mediated AI research (https://openai.com/index/human-oversight-of-ai-research)
+- [OpenAI News] How we built Intelligent UI in ChatGPT (https://openai.com/index/how-we-built-intelligent-ui)
 - [Hugging Face Blog] Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters (https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
 - [Hugging Face Blog] The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level (https://huggingface.co/blog/qwen4-harness-adapters)
+- [n8n Blog] New in n8n Agents: Guardrails (https://blog.n8n.io/new-in-n8n-agents-guardrails/)
 - [n8n Blog] In 2026, partners chose n8n as the AI orchestration layer (https://blog.n8n.io/partner-ecosystem-2026/)
-- [n8n Blog] How we built an AI SDR that aligns with our company values (https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/)
 
 ## Non-Negotiable Daily Checklist
 
