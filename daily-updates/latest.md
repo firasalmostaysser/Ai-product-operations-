@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-20
+# Daily AI Career Brief - 2026-12-21
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Review and Planning**: Focus on weekly scoreboard, gaps, and next week's execution plan.
+- **AI Product Operations**: Focus on triage quality, incident routing, and handoff documentation.
 
 ## Priority Themes
 
@@ -30,8 +30,8 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] Staying in the loop: Measuring human oversight of agent-mediated AI research (https://openai.com/index/human-oversight-of-ai-research)
-- [OpenAI News] How we built Intelligent UI in ChatGPT (https://openai.com/index/how-we-built-intelligent-ui)
+- [OpenAI News] Introducing OpenAI Voyager (https://openai.com/index/voyager)
+- [OpenAI News] GPT-Ada helps physicists make progress on decades-old problems (https://openai.com/index/gpt-ada-physics)
 - [Hugging Face Blog] Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters (https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
 - [Hugging Face Blog] The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level (https://huggingface.co/blog/qwen4-harness-adapters)
 - [n8n Blog] New in n8n Agents: Guardrails (https://blog.n8n.io/new-in-n8n-agents-guardrails/)
