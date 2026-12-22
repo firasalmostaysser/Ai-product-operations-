@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-21
+# Daily AI Career Brief - 2026-12-22
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **AI Product Operations**: Focus on triage quality, incident routing, and handoff documentation.
+- **GTM Automation**: Focus on account research, prospect scoring, and outreach personalization.
 
 ## Priority Themes
 
@@ -30,10 +30,10 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
+- [OpenAI News] Opening an OpenAI Office in Canada (https://openai.com/index/opening-an-openai-office-in-canada)
 - [OpenAI News] Introducing OpenAI Voyager (https://openai.com/index/voyager)
-- [OpenAI News] GPT-Ada helps physicists make progress on decades-old problems (https://openai.com/index/gpt-ada-physics)
-- [Hugging Face Blog] Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters (https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
-- [Hugging Face Blog] The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level (https://huggingface.co/blog/qwen4-harness-adapters)
+- [Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+- [Hugging Face Blog] From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
 - [n8n Blog] New in n8n Agents: Guardrails (https://blog.n8n.io/new-in-n8n-agents-guardrails/)
 - [n8n Blog] In 2026, partners chose n8n as the AI orchestration layer (https://blog.n8n.io/partner-ecosystem-2026/)
 
