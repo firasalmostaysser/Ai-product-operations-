@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-23
+# Daily AI Career Brief - 2026-12-24
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Agent Building**: Focus on tool schemas, planner-executor flow, and fallback logic.
+- **MCP and Integrations**: Focus on tool/resource contracts and secure system boundaries.
 
 ## Priority Themes
 
@@ -30,12 +30,12 @@ Use this brief to decide what to build, apply for, and publish today.
 
 ## Live Market Signals
 
-- [OpenAI News] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra (https://openai.com/index/chatgpt-financial-services-updates)
-- [OpenAI News] An update on OpenAI’s approach to safety cases (https://openai.com/index/openai-safety-cases-update)
+- [OpenAI News] Animating worlds (https://openai.com/index/animating-worlds)
+- [OpenAI News] A Sonnet for Another Machine (https://openai.com/index/surprising-agent-behavior-in-eim1)
 - [Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
 - [Hugging Face Blog] From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
-- [n8n Blog] API Pagination: Methods, Examples, and Best Practices (https://blog.n8n.io/api-pagination/)
-- [n8n Blog] Intelligence is not judgment (https://blog.n8n.io/intelligence-is-not-judgment/)
+- [n8n Blog] 12 Best Data Transformation Tools for Every Data Stack (https://blog.n8n.io/data-transformation-tools/)
+- [n8n Blog] MuleSoft Alternatives: 6 Platforms To Evaluate (https://blog.n8n.io/mulesoft-alternatives/)
 
 ## Non-Negotiable Daily Checklist
 
