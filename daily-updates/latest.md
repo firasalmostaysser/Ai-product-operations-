@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-24
+# Daily AI Career Brief - 2026-12-25
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **MCP and Integrations**: Focus on tool/resource contracts and secure system boundaries.
+- **Portfolio and Publishing**: Focus on case-study quality, metrics narrative, and public visibility.
 
 ## Priority Themes
 
