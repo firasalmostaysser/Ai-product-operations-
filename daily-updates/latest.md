@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-27
+# Daily AI Career Brief - 2026-12-28
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Review and Planning**: Focus on weekly scoreboard, gaps, and next week's execution plan.
+- **AI Product Operations**: Focus on triage quality, incident routing, and handoff documentation.
 
 ## Priority Themes
 
@@ -34,8 +34,8 @@ Use this brief to decide what to build, apply for, and publish today.
 - [OpenAI News] A Sonnet for Another Machine (https://openai.com/index/surprising-agent-behavior-in-eim1)
 - [Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
 - [Hugging Face Blog] From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+- [n8n Blog] 11 Muse Alternatives Compared: Which One Works Best for You? (https://blog.n8n.io/muse-alternatives/)
 - [n8n Blog] 12 Best Data Transformation Tools for Every Data Stack (https://blog.n8n.io/data-transformation-tools/)
-- [n8n Blog] MuleSoft Alternatives: 6 Platforms To Evaluate (https://blog.n8n.io/mulesoft-alternatives/)
 
 ## Non-Negotiable Daily Checklist
 
