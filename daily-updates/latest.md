@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-28
+# Daily AI Career Brief - 2026-12-29
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **AI Product Operations**: Focus on triage quality, incident routing, and handoff documentation.
+- **GTM Automation**: Focus on account research, prospect scoring, and outreach personalization.
 
 ## Priority Themes
 
