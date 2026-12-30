@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-29
+# Daily AI Career Brief - 2026-12-30
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **GTM Automation**: Focus on account research, prospect scoring, and outreach personalization.
+- **Agent Building**: Focus on tool schemas, planner-executor flow, and fallback logic.
 
 ## Priority Themes
 
