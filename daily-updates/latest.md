@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-30
+# Daily AI Career Brief - 2026-12-31
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **Agent Building**: Focus on tool schemas, planner-executor flow, and fallback logic.
+- **MCP and Integrations**: Focus on tool/resource contracts and secure system boundaries.
 
 ## Priority Themes
 
