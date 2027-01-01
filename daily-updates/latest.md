@@ -1,10 +1,10 @@
-# Daily AI Career Brief - 2026-12-31
+# Daily AI Career Brief - 2027-01-01
 
 Use this brief to decide what to build, apply for, and publish today.
 
 ## Theme of the Day
 
-- **MCP and Integrations**: Focus on tool/resource contracts and secure system boundaries.
+- **Portfolio and Publishing**: Focus on case-study quality, metrics narrative, and public visibility.
 
 ## Priority Themes
 
@@ -32,8 +32,8 @@ Use this brief to decide what to build, apply for, and publish today.
 
 - [OpenAI News] Animating worlds (https://openai.com/index/animating-worlds)
 - [OpenAI News] A Sonnet for Another Machine (https://openai.com/index/surprising-agent-behavior-in-eim1)
+- [Hugging Face Blog] Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data (https://huggingface.co/blog/agentic-resource-discovery)
 - [Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
-- [Hugging Face Blog] From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
 - [n8n Blog] 11 Muse Alternatives Compared: Which One Works Best for You? (https://blog.n8n.io/muse-alternatives/)
 - [n8n Blog] 12 Best Data Transformation Tools for Every Data Stack (https://blog.n8n.io/data-transformation-tools/)
 
